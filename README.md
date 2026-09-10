@@ -1,16 +1,27 @@
-## Hi there 👋
+👋 Hi, I'm Shivani Kumari
 
-<!--
-**shivanikumari86039-tech/shivanikumari86039-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE & AI Student
+C++ | DSA | Python
 
-Here are some ideas to get you started:
+🧩 260+ LeetCode Problems Solved
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 project
+Smart Classroom Finder
+
+🌱 Currently Learning
+Python • Web Development • Git & GitHub
+
+🎯 My Goal
+Become a strong Software Developer
+
+━━━━━━━━━━━━━━━━━━━━
+
+💻 Skills
+C • C++ • DSA • Python • Git/GitHub
+
+📌 Projects
+🏫 Smart Classroom Finder
+🧩 DSA Practice
+💡 More projects coming soon...
+
+Learning → Practicing → Building → Improving
