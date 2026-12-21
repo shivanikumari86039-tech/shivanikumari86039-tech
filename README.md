@@ -3,7 +3,7 @@
 CSE & AI Student
 C++ | DSA | Python
 
-🧩 340+ LeetCode Problems Solved
+🧩 350+ LeetCode Problems Solved
 
 🚀 project
 Smart Classroom Finder
